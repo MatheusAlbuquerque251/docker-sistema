@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Meu sistema com Docker</title>
+</head>
+<body>
+  <h1>Meu sistema com Docker</h1>
+  <p>Visitas registradas no banco: <strong id="total">-</strong></p>
+  <button onclick="visitar()">Visitar</button>
+
+  <script>
+    async function visitar() {
+      const resposta = await fetch("/api/visitas");
+      const dados = await resposta.json();
+      document.getElementById("total").textContent = dados.visitas;
+    }
+  </script>
+</body>
+</html>
