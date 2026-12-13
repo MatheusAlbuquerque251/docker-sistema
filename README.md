@@ -12,7 +12,7 @@ Sistema simples com uma API em Python, um banco de dados PostgreSQL e uma págin
 ```bash
 docker compose up -d --build
 ```
-Depois acesse: http://localhost:8080
+Depois acesse: https://glorious-waffle-7j5pg7jrqwxhpq5r-8080.app.github.dev/
 
 ## Como desligar
 ```bash
